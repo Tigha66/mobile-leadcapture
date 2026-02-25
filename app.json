@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "LeadCapture",
+    "slug": "leadcapture",
+    "version": "1.0.0",
+    "ios": { "bundleIdentifier": "com.leadcapture.app" },
+    "android": { "package": "com.leadcapture.app" }
+  }
+}
